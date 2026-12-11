@@ -1,0 +1,6 @@
+{
+  "name": "OMNIX",
+  "description": "Next-generation unified AI intelligence operating system combining multi-agent orchestration, autonomous execution, multimodal studios, development lab, research verification, and living 3D core visualization.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
